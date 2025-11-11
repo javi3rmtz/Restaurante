@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabores del pueblo</title>
+  <link rel="stylesheet" href="style.css">
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+  <header>
+    <h1> Restaurante el sazon del pueblo </h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ 
+  <section id="inicio" class="inicio">
+    <div class="intro">
+      <h2>Bienvenidos</h2>
+      <p>Disfruta de una experiencia gastronómica única, con ingredientes frescos y el sabor tradicional de nuestra tierra.</p>
+      <button>Ver Menú</button>
+    </div>
+  </section>
+
+
+<section id="menu" class="menu">
+  <h2>Menú</h2>
+  <div class="platos">
+    <article>
+      <h3>Bandeja Costeña</h3>
+      <p>Arroz con coco, pescado frito, patacones y ensalada fresca. <strong>$25.000</strong></p>
+    </article>
+    <article>
+      <h3>Arroz con Camarones</h3>
+      <p>Camarones salteados al ajillo sobre arroz cremoso. <strong>$30.000</strong></p>
+    </article>
+    <article>
+      <h3>Sancocho de Pescado</h3>
+      <p>Preparado con ingredientes frescos y sabor del Caribe. <strong>$20.000</strong></p>
+    </article>
+    <article>
+      <h3>Postre de Tamarindo</h3>
+      <p>Un toque dulce y refrescante para cerrar con broche de oro. <strong>$8.000</strong></p>
+    </article>
+  </div>
+</section>
+
+
+  <section id="galeria" class="galeria">
+    <h2>Galería</h2>
+    <div class="imagenes">
+      <img src="Imagenes/bandeja costeña.png" alt="Plato 1">
+      <img src="Imagenes/Arroz camaron.png" alt="Plato 2">
+      <img src="Imagenes/sopa pescado.png" alt="Plato 3">
+      <img src="Imagenes/tamarindo.png" alt="Plato 4">
+    </div>
+  </section>
+
+ 
+  <section id="ubicacion" class="ubicacion">
+  <h2>Ubicación</h2>
+  <p>Nos encuentras en el corazón de Ocaña, Norte de Santander — cerca al Parque 29 de Mayo.</p>
+  <iframe 
+    src="https://www.google.com/maps?q=Ocaña,+Norte+de+Santander,+Colombia&output=embed"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</section>
+
+ 
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <form>
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo Electrónico</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+
+  <footer>
+    <p>&copy; 2025 Sabores del Campo | Todos los derechos reservados</p>
+    <div class="social">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </footer>
+
+</body>
+</html>
